@@ -1,0 +1,14 @@
+# robots.txt for SakuraCat (https://sakuracat.sbs)
+# Generated for optimal Googlebot and Bingbot indexing
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap Location
+Sitemap: https://sakuracat.sbs/sitemap.xml
